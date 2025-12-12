@@ -66,8 +66,10 @@ const AppContent: React.FC = () => {
         // Reset scroll position immediately when navigation starts
         window.scrollTo(0, 0);
         
-        // Keep the loader visible for a minimum duration to ensure smoothness
-        const timer = setTimeout(() => setIsNavigating(false), 800); 
+        // PERFORMANCE FIX: Reduced artificial delay from 800ms to 50ms.
+        // This ensures the loader disappears almost immediately after the new route is ready,
+        // making the app feel much faster on production networks.
+        const timer = setTimeout(() => setIsNavigating(false), 50); 
         return () => clearTimeout(timer);
     }
   }, [isNavigating]);
@@ -137,7 +139,7 @@ const AppContent: React.FC = () => {
   return (
      <>
       <TopProgressBar progress={progress} show={showProgress} />
-      <div className={`transition-opacity duration-300 ${transitionStage === 'in' && !isNavigating ? 'opacity-100' : 'opacity-0'}`}>
+      <div className={`transition-opacity duration-200 ${transitionStage === 'in' && !isNavigating ? 'opacity-100' : 'opacity-0'}`}>
         <Suspense fallback={<div className="min-h-screen"></div>}>
           {renderPage()}
         </Suspense>
