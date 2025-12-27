@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { useUI } from '../contexts/UIContext';
 import { useData } from '../contexts/DataContext';
@@ -26,7 +27,20 @@ export const Footer: React.FC = () => {
                         <span className="text-slate-300 dark:text-slate-600">|</span>
                         <a href="/social" onClick={(e) => handleNav(e, '/social')} className="hover:text-primary-600 dark:hover:text-primary-400 transition-colors">{t.contactUs}</a>
                     </div>
-                    <p className="text-sm mt-2">&copy; {new Date().getFullYear()} {restaurantInfo.name[language]}. All rights reserved.</p>
+                    <div className="text-sm mt-2 space-y-1">
+                        <p>&copy; {new Date().getFullYear()} {restaurantInfo.name[language]}. جميع الحقوق محفوظة.</p>
+                        <p className="text-xs">
+                            تصميم وتطوير بواسطة 
+                            <a 
+                                href="https://www.enjaz.app" 
+                                target="_blank" 
+                                rel="noopener noreferrer" 
+                                className="font-bold text-primary-600 dark:text-primary-400 hover:underline ms-1"
+                            >
+                                شركة إنجاز للحلول الذكية
+                            </a>
+                        </p>
+                    </div>
                 </div>
             </div>
         </footer>

@@ -1,3 +1,14 @@
 User-agent: *
 Allow: /
-Sitemap: https://start.enjaz.app/sitemap.xml
+Allow: /product/
+
+# منع أرشفة لوحة التحكم والصفحات الحساسة
+Disallow: /admin/
+Disallow: /profile/
+Disallow: /checkout/
+Disallow: /payment-status/
+Disallow: /action/
+Disallow: /api/
+
+# رابط خريطة الموقع الصحيح
+Sitemap: https://souqstart.com/sitemap.xml

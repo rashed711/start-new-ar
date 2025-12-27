@@ -1,21 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- الصفحة الرئيسية -->
   <url>
     <loc>https://souqstart.com/</loc>
-    <lastmod>2024-05-21</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2025-02-17</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
+
+  <!-- صفحة روابط التواصل -->
   <url>
-    <loc>https://souqstart.com/#/social</loc>
-    <lastmod>2024-05-21</lastmod>
+    <loc>https://souqstart.com/social</loc>
+    <lastmod>2025-02-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-   <url>
-    <loc>https://souqstart.com/#/login</loc>
-    <lastmod>2024-05-21</lastmod>
+
+  <!-- صفحة تتبع الطلب -->
+  <url>
+    <loc>https://souqstart.com/track</loc>
+    <lastmod>2025-02-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- صفحة تسجيل الدخول -->
+  <url>
+    <loc>https://souqstart.com/login</loc>
+    <lastmod>2025-02-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
+
+  <!-- ملاحظة: يفضل إضافة روابط المنتجات هنا بشكل يدوي أو عبر سكربت ديناميكي إذا كان هناك منتجات ثابتة هامة -->
 </urlset>
